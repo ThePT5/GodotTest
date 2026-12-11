@@ -1,7 +1,7 @@
 extends Area2D
 class_name Sorter
 signal point
-@export_enum("Rec", "Mixed", "NonRec") var trashType
+@export_enum("Rec", "NonRec") var trashType
 
 func _on_body_shape_entered(body_rid: RID, body: Node2D, body_shape_index: int, local_shape_index: int) -> void:
 	if body is not Trash:
@@ -11,4 +11,3 @@ func _on_body_shape_entered(body_rid: RID, body: Node2D, body_shape_index: int, 
 		point.emit()
 	else : 
 		print("No")
-	body.queue_free()

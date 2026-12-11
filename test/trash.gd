@@ -2,23 +2,23 @@ class_name Trash
 extends RigidBody2D
 
 var released = true
-var start = true
+var start = false
+var location
 
 ## This is the class for Trash
 
-var trashType = ["Rec", "Mixed", "NonRec"]
-var randomNumber = randi_range(1,3)
+var trashType = ["Rec", "NonRec"]
+var randomNumber = randi_range(1,2)
 func _ready() -> void:
 	if randomNumber == 1:
 		trashType = 0
 	elif randomNumber == 2:
 		trashType = 1
-	elif randomNumber == 3:
-		trashType = 2
 
 func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
 	if start:
-		state.linear_velocity = Vector2(70, 0)
+		state.transform.origin = location
+		state.linear_velocity = Vector2(0, 0)
 		start = false
 
 	if released != true:
@@ -27,6 +27,11 @@ func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
 
 func setReleased(v) -> void:
 	released = v
+
+func setNewLocation(nLocation) -> void:
+	print(nLocation)
+	location = nLocation
+	start = true
 
 func get_trashType() :
 	return trashType

@@ -5,34 +5,34 @@
 [ext_resource type="PackedScene" uid="uid://d03x6q3jt0smt" path="res://Spawner.tscn" id="3_bqqt8"]
 [ext_resource type="PackedScene" uid="uid://ba4p6yvvyx5cw" path="res://PlayerManager.tscn" id="4_bqqt8"]
 [ext_resource type="PackedScene" uid="uid://iemml48s3ouv" path="res://Wall.tscn" id="5_8qpgq"]
+[ext_resource type="PackedScene" uid="uid://dr8e0x336au2u" path="res://Trash.tscn" id="6_pv6b4"]
 
 [node name="Node2D" type="Node2D" unique_id=1183547318]
 script = ExtResource("1_8qpgq")
 
 [node name="Sorter1" parent="." unique_id=445860404 instance=ExtResource("2_e3m3f")]
-position = Vector2(32, 537)
+position = Vector2(149, 539)
 trashType = 0
 
 [node name="Sorter2" parent="." unique_id=478962776 instance=ExtResource("2_e3m3f")]
-position = Vector2(838, 536)
-trashType = 2
+position = Vector2(721, 537)
+trashType = 1
 
 [node name="MeshInstance2D" parent="." unique_id=1500222833 instance=ExtResource("3_bqqt8")]
-position = Vector2(576.99994, -82)
-scale = Vector2(1086.75, 164.5)
+position = Vector2(576.99994, -17.375)
+scale = Vector2(1048, 35.249996)
 
 [node name="PlayerManager" parent="." unique_id=50518118 instance=ExtResource("4_bqqt8")]
 position = Vector2(157, 689)
 
-[node name="Sorter3" parent="." unique_id=1838434291 instance=ExtResource("2_e3m3f")]
-position = Vector2(438, 538)
-trashType = 1
-
 [node name="StaticBody2D" parent="." unique_id=151629155 instance=ExtResource("5_8qpgq")]
-position = Vector2(1137, 323)
+position = Vector2(1136, 323.00003)
 rotation = -3.1415925
 scale = Vector2(1, 7.862735)
 
 [node name="StaticBody2D2" parent="." unique_id=1267288444 instance=ExtResource("5_8qpgq")]
 position = Vector2(16, 325)
 scale = Vector2(1, 7.864004)
+
+[node name="RigidBody2D" parent="." unique_id=1170681892 instance=ExtResource("6_pv6b4")]
+position = Vector2(-216, 230)

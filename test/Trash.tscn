@@ -12,7 +12,7 @@ size = Vector2(31, 83)
 [node name="RigidBody2D" type="RigidBody2D" unique_id=1170681892]
 input_pickable = true
 physics_material_override = SubResource("PhysicsMaterial_e3m3f")
-gravity_scale = 0.01
+gravity_scale = 0.3
 script = ExtResource("1_tunu6")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=693008734]
